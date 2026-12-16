@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T15:51:23.903Z",
+ "generatedAt": "2026-12-16T22:52:16.113Z",
  "status": {
   "markets": "ok",
   "world": "ok",
@@ -12,331 +12,338 @@
   {
    "symbol": "^GSPC",
    "name": "S&P 500",
-   "price": 6914.48,
-   "changePct": 0.3,
-   "time": "2026-12-16T15:51:17.000Z"
+   "price": 6974.08,
+   "changePct": 1.17,
+   "time": "2026-12-16T21:36:38.000Z"
   },
   {
    "symbol": "^IXIC",
    "name": "Nasdaq",
-   "price": 23218.41,
-   "changePct": 0.48,
-   "time": "2026-12-16T15:51:17.000Z"
+   "price": 23448.498,
+   "changePct": 1.48,
+   "time": "2026-12-16T22:15:59.000Z"
   },
   {
    "symbol": "^DJI",
    "name": "Dow",
-   "price": 47672.54,
-   "changePct": -0.09,
-   "time": "2026-12-16T15:51:23.000Z"
+   "price": 47916.42,
+   "changePct": 0.43,
+   "time": "2026-12-16T21:36:46.000Z"
   },
   {
    "symbol": "^RUT",
    "name": "Russell 2000",
-   "price": 2580.5898,
-   "changePct": -0.19,
-   "time": "2026-12-16T15:36:20.000Z"
+   "price": 2606.771,
+   "changePct": 0.82,
+   "time": "2026-12-16T21:32:02.000Z"
   },
   {
    "symbol": "^VIX",
    "name": "VIX",
-   "price": 24.97,
-   "changePct": -1.69,
-   "time": "2026-12-16T15:36:16.000Z"
+   "price": 23.77,
+   "changePct": -6.42,
+   "time": "2026-12-16T21:15:01.000Z"
   },
   {
    "symbol": "^TNX",
    "name": "10Y yield",
-   "price": 4.8669996,
-   "changePct": 0.58,
-   "time": "2026-12-16T15:36:15.000Z"
+   "price": 4.895,
+   "changePct": 1.16,
+   "time": "2026-12-16T19:59:55.000Z"
   },
   {
    "symbol": "CL=F",
    "name": "WTI crude",
-   "price": 77.96,
-   "changePct": 2.47,
-   "time": "2026-12-16T15:41:26.000Z"
+   "price": 78.72,
+   "changePct": 3.47,
+   "time": "2026-12-16T21:59:56.000Z"
   },
   {
    "symbol": "BZ=F",
    "name": "Brent",
-   "price": 84.03,
-   "changePct": 1.03,
-   "time": "2026-12-16T15:41:20.000Z"
+   "price": 84.89,
+   "changePct": 2.07,
+   "time": "2026-12-16T21:59:59.000Z"
   },
   {
    "symbol": "GC=F",
    "name": "Gold",
-   "price": 3645.4,
-   "changePct": -2.48,
-   "time": "2026-12-16T15:41:25.000Z"
+   "price": 3676.5,
+   "changePct": -1.65,
+   "time": "2026-12-16T21:59:59.000Z"
   },
   {
    "symbol": "SI=F",
    "name": "Silver",
-   "price": 41.825,
-   "changePct": -2.59,
-   "time": "2026-12-16T15:41:18.000Z"
+   "price": 42.55,
+   "changePct": -0.9,
+   "time": "2026-12-16T21:59:58.000Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
-   "price": 42918.84,
-   "changePct": -2.97,
-   "time": "2026-12-16T15:51:24.000Z"
+   "price": 43739.75,
+   "changePct": -1.12,
+   "time": "2026-12-16T22:52:17.000Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
-   "price": 1320.01,
-   "changePct": -4.32,
-   "time": "2026-12-16T15:51:27.000Z"
+   "price": 1348.9,
+   "changePct": -2.22,
+   "time": "2026-12-16T22:52:17.000Z"
   }
  ],
  "world": [
   {
-   "title": "Beyond politics: Viral moments from this year’s G20 summit",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T15:47:14.000Z"
+   "title": "Brazil’s Indigenous leader Chief Raoni laid to rest in Amazon rainforest",
+   "url": "https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral",
+   "source": "© NICOLAS TUCAT, AFP",
+   "date": "2026-12-16T22:45:20.000Z"
   },
   {
-   "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T15:42:52.000Z"
+   "title": "Google agrees to $1 billion children's privacy settlement over AI search",
+   "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
+   "source": "© Kirill KUDRYAVTSEV, AFP",
+   "date": "2026-12-16T22:37:13.000Z"
   },
   {
-   "title": "'If there is a country that wants peace, it is Ukraine', Macron says in response to Trump",
-   "url": "https://www.france24.com/en/video/20261216-if-there-is-a-country-that-wants-peace-it-is-ukraine-macron-says-in-response-to-trump",
+   "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T22:32:00.000Z"
+  },
+  {
+   "title": "Latvian security guard jailed for spying for Russia",
+   "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "date": "2026-12-16T22:15:30.000Z"
+  },
+  {
+   "title": "EU, India sign 'mother of all trade deals'",
+   "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
    "source": "France 24",
-   "date": "2026-12-16T15:40:53.000Z"
+   "date": "2026-12-16T21:56:57.000Z"
   },
   {
-   "title": "France ready to 'shake hands with the killers of my people', Afghan athlete Marzieh Hamidi says",
-   "url": "https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20261216-france-ready-to-shake-hands-with-the-killers-of-my-people-afghan-athlete-marzieh-hamidi-says",
-   "source": "France 24",
-   "date": "2026-12-16T15:39:20.000Z"
-  },
-  {
-   "title": "Gaza families struggle to survive winter as rain floods displacement tents",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T15:29:24.000Z"
-  },
-  {
-   "title": "Australian retailer Woolworths hit by huge cyber attack",
-   "url": "https://www.france24.com/en/video/20261216-australian-retailer-woolworths-hit-by-huge-cyber-attack",
-   "source": "France 24",
-   "date": "2026-12-16T15:25:37.000Z"
-  },
-  {
-   "title": "Khelif empowering a new generation of female boxers",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T15:25:20.000Z"
-  },
-  {
-   "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+   "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
    "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "date": "2026-12-16T15:24:44.000Z"
+   "date": "2026-12-16T21:50:42.000Z"
   },
   {
-   "title": "Hybrid attacks: How reliance on US systems makes Europe vulnerable",
-   "url": "https://www.france24.com/en/video/20261216-hybrid-attacks-how-reliance-on-us-systems-makes-europe-vulnerable",
+   "title": "Google agrees to $1bn settlement over AI use in schools",
+   "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T21:48:39.000Z"
+  },
+  {
+   "title": "Uganda arrests former army chief on subversion charges",
+   "url": "https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges",
    "source": "France 24",
-   "date": "2026-12-16T15:23:47.000Z"
+   "date": "2026-12-16T21:33:18.000Z"
   },
   {
-   "title": "Romania on the front line against Russian hybrid warfare",
-   "url": "https://www.france24.com/en/tv-shows/focus/20261216-romania-on-the-front-line-against-russian-hybrid-warfare",
+   "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+   "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T21:04:10.000Z"
+  },
+  {
+   "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+   "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T20:59:38.000Z"
+  },
+  {
+   "title": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
+   "url": "https://www.france24.com/en/hybrid-war-we-have-to-have-consequences-that-matter-to-russia-former-cia-officer-says",
    "source": "France 24",
-   "date": "2026-12-16T15:10:45.000Z"
+   "date": "2026-12-16T20:52:44.000Z"
   },
   {
-   "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
-   "url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
+   "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+   "url": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+   "source": "NPR",
+   "date": "2026-12-16T20:51:51.000Z"
+  },
+  {
+   "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+   "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-16T14:58:11.000Z"
+   "date": "2026-12-16T20:50:26.000Z"
   },
   {
-   "title": "Papuan protesters clash with Indonesian police after deadly riots",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T14:55:08.000Z"
-  },
-  {
-   "title": "Israel ‘inadvertently’ fires on UN post in Syria, UN sources say 2 killed",
-   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T14:53:16.000Z"
-  },
-  {
-   "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
-   "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T14:50:41.000Z"
-  },
-  {
-   "title": "Why has Australia sold half of its gold reserves?",
-   "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T14:34:41.000Z"
-  },
-  {
-   "title": "Some G20 leaders chose not to stay at Trump’s resort: Why that matters",
-   "url": "https://www.aljazeera.com/news/2026/12/16/some-g20-leaders-chose-not-to-stay-at-trumps-resort-why-that-matters?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T14:34:16.000Z"
-  },
-  {
-   "title": "Iran: How war and poverty are militarizing classrooms",
-   "url": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-world-4025-rdf",
-   "source": "DW",
-   "date": "2026-12-16T14:31:00.000Z"
-  },
-  {
-   "title": "India-US trade deal: What's at stake for the Indian economy?",
-   "url": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-world-4025-rdf",
-   "source": "DW",
-   "date": "2026-12-16T14:27:00.000Z"
-  },
-  {
-   "title": "REPLAY: Macron hits back at Trump on Ukraine after Zelensky meeting",
-   "url": "https://www.france24.com/en/video/20261216-replay-macron-hits-back-at-trump-on-ukraine-after-zelensky-meeting",
-   "source": "France 24",
-   "date": "2026-12-16T14:26:50.000Z"
-  },
-  {
-   "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
-   "url": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T14:25:59.000Z"
-  },
-  {
-   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "date": "2026-12-16T14:22:58.000Z"
+   "date": "2026-12-16T20:46:34.000Z"
   },
   {
-   "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
-   "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "date": "2026-12-16T14:21:56.000Z"
-  },
-  {
-   "title": "Le Pen seeks to overturn embezzlement conviction ahead of French presidential election",
+   "title": "🔴French court sets stage for ruling on Le Pen embezzlement appeal before presidential election",
    "url": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election",
-   "source": "© Richard Bouhet, AFP",
-   "date": "2026-12-16T14:19:24.000Z"
+   "source": "France 24",
+   "date": "2026-12-16T20:41:07.000Z"
   },
   {
-   "title": "From crematoriums to fridges, hackers turn everyday machines into targets",
-   "url": "https://www.france24.com/en/europe/20261216-from-crematoriums-to-fridges-hackers-turn-everyday-machines-into-targets",
-   "source": "© France 24",
-   "date": "2026-12-16T14:19:16.000Z"
+   "title": "Ukraine wants to boost mobilization despite war fatigue",
+   "url": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-world-4025-rdf",
+   "source": "DW",
+   "date": "2026-12-16T20:36:00.000Z"
   },
   {
-   "title": "Turkiye in talks with Indonesia over S-400 systems, says Erdogan",
-   "url": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
+   "title": "Alaska says no criminality in same-name US Senate race investigation",
+   "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-16T14:16:44.000Z"
+   "date": "2026-12-16T20:35:55.000Z"
   },
   {
-   "title": "France battles disinformation ahead of elections",
-   "url": "https://www.france24.com/en/video/20261216-france-battles-disinformation-ahead-of-elections",
+   "title": "Did Trump really say he has 'no respect' for Emmanuel Macron at the G20?",
+   "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261216-did-trump-really-say-he-has-no-respect-for-emmanuel-macron-at-the-g20",
    "source": "France 24",
-   "date": "2026-12-16T14:12:47.000Z"
+   "date": "2026-12-16T20:34:51.000Z"
   },
   {
-   "title": "Death toll in India coal mine blast rises to 18 as hopes of survivors fade",
-   "url": "https://www.france24.com/en/video/20261216-death-toll-in-india-coal-mine-blast-rises-to-18-as-hopes-of-survivors-fade",
+   "title": "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
+   "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
    "source": "France 24",
-   "date": "2026-12-16T14:11:05.000Z"
+   "date": "2026-12-16T20:13:49.000Z"
   },
   {
-   "title": "A reset of Israeli-EU relations as Kallas visits West Bank?",
-   "url": "https://www.france24.com/en/video/20261216-a-reset-of-israeli-eu-relations-as-kallas-visits-west-bank",
+   "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T20:08:52.000Z"
+  },
+  {
+   "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+   "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T20:04:59.000Z"
+  },
+  {
+   "title": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
+   "url": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T19:53:55.000Z"
+  },
+  {
+   "title": "Tribute to French Holocaust survivor exposes a dark history Le Pen’s far right cannot shake off",
+   "url": "https://www.france24.com/en/france/20261216-tribute-french-holocaust-survivor-ginette-kolinka-exposes-dark-history-le-pen-far-right-cannot-shake-off",
+   "source": "© Artur Widak, NurPhoto via AFP",
+   "date": "2026-12-16T19:36:49.000Z"
+  },
+  {
+   "title": "How to fight a hybrid war? What's the answer to Russian disinformation and sabotage?",
+   "url": "https://www.france24.com/en/tv-shows/the-debate/20261216-how-to-fight-a-hybrid-war-what-s-the-answer-to-russian-disinformation-and-sabotage",
    "source": "France 24",
-   "date": "2026-12-16T14:09:51.000Z"
+   "date": "2026-12-16T19:28:22.000Z"
+  },
+  {
+   "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+   "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "date": "2026-12-16T19:26:16.000Z"
+  },
+  {
+   "title": "New York AG probes Nvidia board on CEO’s affair",
+   "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T19:24:52.000Z"
+  },
+  {
+   "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T18:53:17.000Z"
+  },
+  {
+   "title": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
+   "url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T18:46:44.000Z"
+  },
+  {
+   "title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+   "url": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T18:31:27.000Z"
+  },
+  {
+   "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+   "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T18:30:20.000Z"
+  },
+  {
+   "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
+   "url": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T18:23:42.000Z"
+  },
+  {
+   "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+   "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "date": "2026-12-16T18:10:29.000Z"
+  },
+  {
+   "title": "PSG see off Sundowns to retain Intercontinental Cup",
+   "url": "https://www.france24.com/en/sport/20261216-psg-see-off-sundowns-to-retain-intercontinental-cup",
+   "source": "© Mahmud Hams, AFP",
+   "date": "2026-12-16T18:05:33.000Z"
+  },
+  {
+   "title": "Is Europe ready to fight a hybrid war?",
+   "url": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war",
+   "source": "France 24",
+   "date": "2026-12-16T18:03:29.000Z"
   },
   {
    "title": "Florida couple charged after pet raccoon kills baby at nursery",
    "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "date": "2026-12-16T14:08:06.000Z"
+   "date": "2026-12-16T17:46:06.000Z"
   },
   {
-   "title": "Trump says he believes Zelensky doesn't want deal as Ukraine war overshadows G20",
-   "url": "https://www.france24.com/en/video/20261216-trump-says-he-believes-zelensky-doesn-t-want-deal-as-ukraine-war-overshadows-g20",
-   "source": "France 24",
-   "date": "2026-12-16T14:07:09.000Z"
-  },
-  {
-   "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-   "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T14:04:07.000Z"
-  },
-  {
-   "title": "Money and missiles on agenda as Zelensky heads to Paris",
-   "url": "https://www.france24.com/en/video/20261216-money-and-missiles-on-agenda-as-zelensky-heads-to-paris",
-   "source": "France 24",
-   "date": "2026-12-16T14:03:36.000Z"
-  },
-  {
-   "title": "A parent's guide to AI holiday gifts",
-   "url": "https://www.france24.com/en/tv-shows/entre-nous/20261216-a-parent-s-guide-to-ai-holiday-gifts",
-   "source": "France 24",
-   "date": "2026-12-16T14:01:05.000Z"
-  },
-  {
-   "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-   "url": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-   "source": "NPR",
-   "date": "2026-12-16T13:58:16.000Z"
-  },
-  {
-   "title": "Cinemas prepare for 'Dunesday' box office showdown",
-   "url": "https://www.france24.com/en/video/20261216-cinemas-prepare-for-dunesday-box-office-showdown",
-   "source": "France 24",
-   "date": "2026-12-16T13:41:49.000Z"
-  },
-  {
-   "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-   "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+   "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "date": "2026-12-16T13:27:46.000Z"
+   "date": "2026-12-16T17:45:34.000Z"
   },
   {
-   "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
-   "url": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T13:09:47.000Z"
+   "title": "Could US President Trump push for military intervention in Cuba?",
+   "url": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf",
+   "source": "DW",
+   "date": "2026-12-16T17:22:00.000Z"
   },
   {
-   "title": "‘Killer bread’: How aluminium flakes triggered sliced loaves recall in US",
-   "url": "https://www.aljazeera.com/news/2026/12/16/killer-bread-how-aluminium-flakes-triggered-sliced-loaves-recall-in-us?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T13:06:20.000Z"
+   "title": "\"There is no democracy without free, independent, verified and balanced information\"",
+   "url": "https://www.france24.com/en/europe/20261216-there-is-no-democracy-without-free-independent-verified-and-balanced-information",
+   "source": "© France 24",
+   "date": "2026-12-16T17:19:41.000Z"
   },
   {
-   "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-   "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-   "source": "NPR",
-   "date": "2026-12-16T12:21:39.000Z"
+   "title": "\"People need reliable information to make their own opinion based on facts\"",
+   "url": "https://www.france24.com/en/europe/20261216-people-need-reliable-information-to-make-their-own-opinion-based-on-facts",
+   "source": "© France 24",
+   "date": "2026-12-16T17:19:24.000Z"
   },
   {
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "date": "2026-12-16T10:02:36.000Z"
+   "title": "\"Our media are under attack, especially when our brands are impersonated by fake identities\"",
+   "url": "https://www.france24.com/en/europe/20261216-our-media-are-under-attack-especially-when-our-brands-are-impersonated-by-fake-identities",
+   "source": "© France 24",
+   "date": "2026-12-16T17:19:06.000Z"
   }
  ],
  "quakes": [
+  {
+   "mag": 5.7,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "time": "2026-12-16T21:13:03.171Z",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
+   "tsunami": true
+  },
   {
    "mag": 5.7,
    "place": "Bonin Islands, Japan region",
@@ -349,13 +356,6 @@
    "place": "91 km SW of El Palmarcito, Mexico",
    "time": "2026-12-16T05:59:49.675Z",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
-   "tsunami": false
-  },
-  {
-   "mag": 5.3,
-   "place": "24 km NW of Norsup, Vanuatu",
-   "time": "2026-12-15T19:12:27.705Z",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
    "tsunami": false
   },
   {
@@ -381,6 +381,13 @@
   },
   {
    "mag": 4.9,
+   "place": "64 km NE of Ossora, Russia",
+   "time": "2026-12-16T20:49:27.493Z",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6m1",
+   "tsunami": false
+  },
+  {
+   "mag": 4.9,
    "place": "27 km E of Marihatag, Philippines",
    "time": "2026-12-16T11:51:36.872Z",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq",
@@ -388,16 +395,9 @@
   },
   {
    "mag": 4.8,
-   "place": "Bonin Islands, Japan region",
-   "time": "2026-12-15T17:52:06.042Z",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl",
-   "tsunami": false
-  },
-  {
-   "mag": 4.7,
-   "place": "92 km SE of Gul’cha, Kyrgyzstan",
-   "time": "2026-12-15T18:54:11.818Z",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw",
+   "place": "268 km SSW of Severo-Kuril’sk, Russia",
+   "time": "2026-12-16T17:27:26.219Z",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6k3",
    "tsunami": false
   },
   {
@@ -408,17 +408,17 @@
    "tsunami": false
   },
   {
-   "mag": 4.6,
-   "place": "181 km SW of Nikolski, Alaska",
-   "time": "2026-12-15T20:50:55.151Z",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6eh",
+   "mag": 4.5,
+   "place": "22 km NNE of Sincik, Turkey",
+   "time": "2026-12-16T10:45:38.117Z",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij",
    "tsunami": false
   },
   {
-   "mag": 4.6,
-   "place": "140 km NW of Tobelo, Indonesia",
-   "time": "2026-12-15T19:23:08.421Z",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e5",
+   "mag": 4.5,
+   "place": "198 km SSW of Panguna, Papua New Guinea",
+   "time": "2026-12-16T10:30:51.788Z",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ih",
    "tsunami": false
   }
  ],
@@ -461,7 +461,7 @@
   {
    "title": "Tropical Cyclone Bertrand",
    "category": "Severe Storms",
-   "date": "2026-12-16T00:00:00Z"
+   "date": "2026-12-16T12:00:00Z"
   }
  ],
  "topics": [
@@ -512,40 +512,40 @@
    "newsStale": true,
    "headlines": [
     {
-     "title": "EU and India Sign Trade Agreement in Shift Away From Trump",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZzdvOHBjTkgxT1Y5bE1STXNLYVhVTUpRNzB1dUNyeExUSEQtX0lSajhWcFVvWVRSRGc1WDdzbFZ4NmdtemxmSmdVcl80aVhhVjdGZW13NkJna09OcEhXY0pWdlh0ejdhUjNjMjZsRTMyTElqc21BSHhhRG0tclpIcU5GSWNvOHVfem1Ja1BFZTAyLUYzcUFkbm91QVQ4eW1kb0JXN3NwNGZrbTY2YXc?oc=5",
-     "source": "Bloomberg.com",
-     "date": "2026-12-16T15:36:27.000Z"
+     "title": "Trade Court Judge Set to Open Door to Tariff Refunds for Thousands of Importers",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZW54ZDdWTEVNSU5wQlYzcl96Q2NNeEhNZkc0d0lBRkNZR21QTGFsMzk5cW9DUm9rdXpmUkNnN2ZIa3FHZkRHYjlZTUh5SFdaeGZvUWU2Wk0zU1lUVFFWTHhpZE5HczJ3X3FRdUtGRThyYUttb2VnMi12ZzNVMkZ4ZmJfTzVYMVJTbl8xRkIzeWhpamZHV3FqRlduTFlybDFCVDlVUE02SENJeU4tRzlXVEl6ZE9PMlRWay1hdHVoYk44ak5ERm0wSg?oc=5",
+     "source": "Law.com",
+     "date": "2026-12-16T22:28:59.000Z"
     },
     {
-     "title": "How Section 232 Pharma Tariffs Are Affecting CDMOs",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVVhLV2JzQ0R1WWJReVJhalNXTUMzbFpMbXJOMG9MYld4MGZubUwwNmhoekFtN1g0R0owaUQ4YzBwSDl1UzZKbGxOQldMbjlaWGdTQjM1UEhRczBjUFpjbnpWSDIydG9BOGtObjlqRzRnRGVOQ21vNlZocER5S05ZaGRlRU9XVl9Bampxa2NCejZuLXVfTGx0dA?oc=5",
-     "source": "Contract Pharma",
-     "date": "2026-12-16T15:31:20.000Z"
+     "title": "Indonesia targets January 1 rollout for zero-percent IEU-CEPA tariffs",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQamdDaktZLVNaWjlHVEtSTFhjNkR6SVVqc1BYeTZwWTRMOHpPbmQteFVTb1k0LUd6MmpZbm82cUhja3ZiYXZ5dllRWDVQMlFOTXNKM3IzVUhHMFJGQnZ5Yk1sSkYzME9RSTVhZzNoMGFvUVVDNFRJVTE4VTJjdzBqOWs4dW4xUEVrS3dOdlY1N3FoVlhxejItR1ZSUHdTRGJQcmN4bGdNYVJLdFXSAbABQVVfeXFMTVdwbHR4dXFmUFl0cWN2SUZuMFdsM1YwcmtBbEJuRDJoLVVUQ0dFTTRRa2VEZWlFNGltQXpsOWJvdDctZVVoUVRPRDdCUWRDY2o2S1FJX05wYlJXd1lGUTZJSE4xOWhrR1BIOVZhT3B5YlFDYnRabTJvNVk1OUY5eW1vNEt3aDVJeUJmRzRRc0R3MjBYZkswY0hPb2RPOU9fRFotdnB6cldSU1h5VVZYXzA?oc=5",
+     "source": "ANTARA News",
+     "date": "2026-12-16T22:27:14.000Z"
     },
     {
-     "title": "US trade finding raises new risks for plastics manufacturers in Mexico",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUGVzb2N3VjJKYlpsYVA5dnY2ajh4XzJ6OS00ajFseVZiR0pDcWFVOXF4QnJZMm1kdGxZc2tPeG5xUHJaLUpVcm9ZMlZnTm5ud29iRURIdEtZQXlyaURHdGZxR01hQXJDVW9lWWlHTUZ1SWpZZTlZN0NIY3lmYm9UT0ZrTDAwcWFfa1NPWld6a0NVem5mbHo2OXdOWm16cENVSzZqTG9PRGQ5SEFO?oc=5",
-     "source": "Plastics News",
-     "date": "2026-12-16T15:21:25.000Z"
+     "title": "Mexico pushes for U.S. trade deal amid tariff tensions",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93WHprcVlUQnpHd05tV1J1Rk1FQWliTXk5QXBGNWJPX1FFQkZNcThmbmtsUFpCYjJkM1dDanlZNFJzeWtsVkF4M3FJemRpRGptblgyZ3o1QTZOR0RCcnFvY3drMmZTcXVmSE02NnR0UUVvQ2ItbFp5VUN1Y1U?oc=5",
+     "source": "The Business Journal",
+     "date": "2026-12-16T22:26:53.000Z"
     },
     {
-     "title": "Canada, Mexico and Brazil Announce New Trade Bloc in the Face of U.S. Tariffs",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUXNCdXdnNDVzZi14amZ6a08xM2lrZ0h1SUZ2RXlXZ1VqNENBejZhenZSdmEwanJZNnhXUU9ycWJIR2hCdGl6bXU3Wjd0bTRsbi1iVl8xdjRNYXR1cjBqbDQxd0dhUGlPaERfYi16TUNYbEtJYkQzaHlCa2lwbmQ1ZXVwVmVSY2YzeHVTem9jUHBoYUhkeFhoRnZvVGR6STZBTFl2VG5uUkljQVJ2WW1iT280MmxQYmJPOHNzSENBWU90QQ?oc=5",
-     "source": "Democracy Now!",
-     "date": "2026-12-16T15:13:33.000Z"
+     "title": "Markey to Big Corporations: Give Tariff Refunds to Consumers, Not Rich Executives",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85dkROUVpXc20xM1NaeHpKMU5rZ3cxVXlPVFpvOUpmNTNzeUJqUy1oMzZMd0FqalcyTjB6OTJBZEVLYTdSSEV3cnV5SXFHY3VuM1pzcGs2b1FJVGZVd1REdkJHSGNuVzBrN3ZIdXpQcw?oc=5",
+     "source": "Common Dreams",
+     "date": "2026-12-16T22:26:44.000Z"
     },
     {
-     "title": "Indian auto component exporters may face further US tariffs amid excess capacity probe: ACMA",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUmZfakNKRDZ5azF3UXhaVGo5WGhPYzQzUV9Fb0hTdy1XTkUxR21sdi1YbHVfQXhBX0tsaG5ibW4xWEN3QW56TFlPMFNmMHdrVEIxVzNFZGt0cEdDcUVVQWlSeDBYRW5FM0RnakFMWUdOVUc3S2VXREFGZ2M1MXVVZnVHcmI1QVptaHpjejRiNFQ2SUVhS1MwVk1VTHRkRTFoYzJFVlk3QkJZMWRYQnFRU0U0T09IOWhYaXVZWHhER1poT05ZM0VWNXpfUTdvOFlvV09pR3JfNXRzQ3IwSTNfTGJTNkNCdk00UTdwQmhWR19qWEl1U3ExbEszekF6UdIBgwJBVV95cUxOQUc5a0U2aFhJNVhNMU1EVVJ6ZGVfRGNSamVraDg0bzVmM1JhRGNDcWd1aWM0aE9QVFY0REF4OE9DV2psZ3ZzYXJORG43YnZ5ZTAyQV9IS01IeVU3Z2tRdDgzaU1KRVB2d3JvazFQazhEeXh3WUlGWjBUVWxKc3ZadXdDTUVwMWtfbm9fanc4RmU0dVRpSXJKNWxCRlVrdllGX0NmT2UxeUFHVXE5MHRUY0dtOWJ1US1MYmk2WkptTFNxZXR0ZUZwcVl6Rk1hdmpFWG9PREFQR0o4bTVsSnB5aGtOaXQ2bWRhdDdKTV9xS1h5S3hvdUxwbjRXa1FjU1FJaE9r?oc=5",
-     "source": "The Economic Times",
-     "date": "2026-12-16T15:03:50.000Z"
+     "title": "Markey sends letters to companies asking for details on tariff refunds",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM05HWDZrX2U5V1g0WVdFOXdvMnBLTmw1cFliRl9lNzM4M1hfMUlvMTdpdDFTNkVhMGx4dTFSZG5oQW05bVp6ZFU4eEtxdDU0bGRsYnpYQXd3N1NEenFwR1Q5eWhnREw2eXg2cWZlVnUzUGtMaFY0LW0zZzFJZFI0NExZOXZ0dV9rTEU0eEVxY9IBlAFBVV95cUxOTllieVZaeXpsQ19qaTI3UEQtb0xJMDcwZlhyYzBYVGdqRWpJRTluV1hZX0VkYnJfNkZVNTR0UFFvTHJlR1lhYnFsREUtTl9GYWZpczBMRXl0YlFiRzZqcHl0S2p1M1BSNmphNElaOGVoQjlfTjFPYVhFRGRMejl4MWphR2ZIWXV2VExvQ2k0S3J0bW5B?oc=5",
+     "source": "The Hill",
+     "date": "2026-12-16T22:19:00.000Z"
     },
     {
-     "title": "Canada Won’t Sign A ‘Bad Deal’ To Avoid January Trump Tariffs",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWgzRVgxQk1lX01XQmxoZWxSdlhHd2ZidDI4ZXpCRzVxWVdPSDMtTlFhTXBxVllVZy1mb0s3Z3VqVWYzQXBGYklnYWZhOHNIcW56dlB3OHZhcm1PTUQ3TlhMUjJweWpUX2RTVmVicHdpaUJFemVEWGliTVB6TlRDSVBtaGhZbnlEYWdLb09rOUtXY3B0Mlp6RTFoRkM?oc=5",
-     "source": "GM Authority",
-     "date": "2026-12-16T15:03:42.000Z"
+     "title": "Nigeria telecom tariffs: NCC eyes rise after 50% hike",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80TkVGUDRfS1otNW9kdnJMTHZPR2ZQakkxUkpzUC15bUpVNXpLaFU4UTlWN25wdmRVQ0FJRWttR1ZfNWVwbHpoYkd2UmpCOVNxaFhXZndvSWNSdW5SQUZLYXRpa2xEd0Y2M0E?oc=5",
+     "source": "DNE Africa",
+     "date": "2026-12-16T22:02:15.000Z"
     }
    ],
    "spike": false
@@ -597,40 +597,40 @@
    "newsStale": false,
    "headlines": [
     {
-     "title": "U.S. Says it Has International Support for Its Iran Policy, Allies Are Also Applying Economic Pressure",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YRWRnM195Q0VjbGVsRTQwOGk5QkV3QkZNNzBlZmRUbzhfa0FVUi00cV9CZ3hXS0tHYzd0SW8za1JKYVpoOWEzX2pMWUZJQ1pCbTVqUGpKS2JPUFBjcm9jRm5JNG85NXkxYkd2Smxud3pidzdVYlFmMA?oc=5",
-     "source": "International Business Times",
-     "date": "2026-12-16T15:49:01.000Z"
+     "title": "Van Orden Warns Armenia’s Iran Trade Risks Undermining U.S. Sanctions",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVzVtS2tER2JYd3RpWU5FWlJJY01QSnZNeEFhRThDczQwc2xNZzIwQWtlc253cGkwZE5TczF4MnFyWVoyMEtuMDVxQkRSUDh1WlJ2R1dfaW53bkJkZW81QVctTzNWU3RKR3dWMjd6ckpBRFdRMGt1bllfeTJEbldydVFKNWlpQWtGZHpVbmxTbTRyZ0RxTVRtOGNiOG1qcWRNMzlRYU9QNjZlMVp5Z2FrSTNhSVVMcjVjRGxHY1N1NVBlR085V1hYWTh6aXVxS2t4MmlaZ3lIbXoxRWIwUm1nOTdZUExzRjB0Q3lobQ?oc=5",
+     "source": "Breitbart",
+     "date": "2026-12-16T22:47:01.000Z"
     },
     {
      "title": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTYxNWI5ZEFhTGtSRTZua3REbEw5T3Q1aklhLTBiNWVHX1FSM2hlbVZrUGJhLVVYOUFxTjZ3dWkycmc3WTlkMnZ6SUdOMjJETFZwdEV6SnlUSThCa0xQRjdNOWFKb1NTODdpZzVEVHFzck9OYkgwTUZJMXZKRmxWclJqTGViblZUT3dvelZZRUFYcXZUSHhHVXhwVFAwdzRUY0E1Ulg0emViZGZlODFXWU5lQUpGQVFVbmEwcQ?oc=5",
      "source": "EEAS",
-     "date": "2026-12-16T15:47:13.000Z"
+     "date": "2026-12-16T22:18:20.000Z"
     },
     {
-     "title": "Rwanda’s Kagame defiant as EU sanctions newly appointed mining minister",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc2VZUkVWb2xBMno1MVN6THo0SFdfM3d0OW1JNzgxWjZVZzNJX24zYy1WMVBQVHpNY0hKN3NRZU1CR1dpeS1INEIwdWNGNW5jVE82V2RsX192VThQMHl1YUZWSGlXWGNWejJXdnptZDlPbkdCX2N0NmFEVWxfVC16dUlfbGlQUDlIWXNjSmlnRlQ0SlYtWW9wVXoxalBxZGN6ZG1fTmk1WGF6bTZjWWVDNHlxVDg?oc=5",
-     "source": "GBC Ghana Online",
-     "date": "2026-12-16T14:24:54.000Z"
+     "title": "Russian billionaire Roman Abramovich's former steel plant tied to $1 billion sanctions case",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObDNKbDZDUFFzelZPazI3WFN5YlVIZEZkZzdDWC1Jck5SUFcxQnNZdm5PV0wtQzhjbDFaT0J4TEx1X0xTdVFNOVY0RkJWU2ZHeWRfVVNBYy05Q1ZsMjVTRklrY2hlNHd3WFVtTVNLc09NNmN1aFl2bDA3THpCeURsYm42azVGaGV4Zml3bFg0c0I1WXFyNldFcUNabEZjQ3NUQUxJeTBkdVVnaEZpd01yQlItTEthajJyODNDNkZ2aUg1djZXSk9DQzA2cndkTE1t?oc=5",
+     "source": "Billionaires.Africa",
+     "date": "2026-12-16T21:48:06.000Z"
     },
     {
-     "title": "Is the ISDS threat against EU sanctions overblown? Mikhail Fridman’s delisting and the lessons from Emergofin v Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdzZISTN3Tm55MS05OVZ0YUdNS2M5S2YyWDBvckhfVHphYVFrSmZvTEhaOXdyUV9rdnZGQm5lbjNfbUZuTEE0YnJGZ0RzbHZOLU5BaTQycnlrN051eDVMU0ZUbkpPcjhJeDdBQTdFNjB3MEw1TWxiQWRqQms5bmJZbWZKdDRFdUVTdzQ2c0tnSzZ0dndfemJPUDlrMTFJQm1xTjdEUVZuWGZhVzBQSWJDdTV4bFJsblJjQWZIanJMUWVtUXBBMEtwNGFaSVRJVllQYkJ3bmtnQjZDLUk?oc=5",
-     "source": "EJIL: Talk!",
-     "date": "2026-12-16T14:06:39.000Z"
+     "title": "Cuba Braces for Its Hardest Year in Decades Amid Deepening Economic Crisis",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2MtX294SnBGeENWdlUySW8xV3NEQ2p0b3dkSkJFN2lpbmNCV21BM2k2LUt6dFNKUXNEYmMtUlNtcWxDbUZqVEY1ZnZldmJwRlktQ2lqeTFVNW1xM29pSURuVG5mdi14OWJNSnQ4LWxXMWFwTTl6RUdac2lSV0VXaGNQU1FLblpjMVVNblh2dy1pQXBMN3NFTkVqaVFhU1F1cXoyelFBRGt1enVPbi1n?oc=5",
+     "source": "The European Times",
+     "date": "2026-12-16T21:26:45.000Z"
     },
     {
-     "title": "US Presses Cuba to Privatize State Industries for Sanctions Relief",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LWkpOY29jSzRHaFRjTWZScVdYTUtuSjlNYUxCRVpBX1JrTFR1Uldwcmw0c3JIeVgza0pMWlhWdnR0V1lUXzQ4eXFjcUc1UGV5M3VRNUF1NFpmeUYySzV1Y3gwUWRVQXkwR3l4cnBVVWNlTnMtWDR6LQ?oc=5",
-     "source": "BeritaJejaring.co.id",
-     "date": "2026-12-16T13:24:31.000Z"
+     "title": "Why Does the US Still Blockade Cuba? The Embargo, the Cuba Lobby and Regime Change",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sVUYxV09tWmFTWE9XYVVVZEhpTVBnZUt2bTdBb3p3OWVqNElaa0NxQ3VUOFYzSzdMTTJOaXVTOUx6OXJ3c3FmN291QS1wQ01GbEdiZXotVG1CbEE?oc=5",
+     "source": "Sherafy.com",
+     "date": "2026-12-16T21:25:57.000Z"
     },
     {
-     "title": "Sanctions, Economic Pressure on Iran Destined to Fail: FM",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQnQ4MjNHNHJyQW1kTXBaZVpJYjA4empxUy10bEdtUkRCTmctM0tZR2ZudFBoUnd5cnFfRHdVaXlWeVZ5T1dGNVpfelBFMFA3Z09SR3cxQk05aTVUUW56dnZaekN2bVZJZXdYQVQzdk44TTVibk1ySmNYZzY1UnQ4YnJLdVVONEJQRXFoWUZPeDRjNUxyTjRRMVg4UG84Ti1RbUl3TXVxS0JVM1l30gGyAUFVX3lxTE90Znl4VDN4RlhySnRUdElhNW5SZFV4Ym8zNG9vUUZXb08xTkJZTjlxdVBGVmNHMjFxV0hXM0wxNG5Ta2lrUHVydXd6azBsQzhvUGNGb1dIck40YkdDM3l1cFViekNEc1lOaXhZemlUOWVhUDZIVzJBV3ZVaExLbm1FNUlPUUsxaGJLalRkeFg1VTFRT0wtdW9OMVMyTC16ZmtYaTJIaGwzblRCWDc5a0JQZ3c?oc=5",
-     "source": "Tasnim",
-     "date": "2026-12-16T13:23:43.000Z"
+     "title": "Oil-rich Iran concludes 5-country diplomatic push in Africa as it seeks new economic and political alliances amid US, EU sanctions",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeFR5SnFHRmhvWmtCbENENDkyaFJJOUJ3NXJRWWtTNExfaHhsaGV2RV81SWVHVjBBYy1KMzVaQjJPVTloanY5ekRFek1ZN09oSm1ZOWswNXZRNDdjSkZEMG5nUDR5ZGdFbkpRSFY2TS1fU00ydmlxamFhUFJOandOQWt4TVdSQ2w4S0xzQzJ2Ym1SU0dfZVlwWGp1ckpfNFBfbG5JVWNyTldnTldYRFN3U3B4UnVkZF9tX1dUTEphdzVCOU1oS2FsdTVlRXRjNWR2MXl1RFlIbC0?oc=5",
+     "source": "Business Insider Africa",
+     "date": "2026-12-16T21:01:44.000Z"
     }
    ],
    "spike": false
@@ -682,40 +682,40 @@
    "newsStale": true,
    "headlines": [
     {
-     "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaW5iQmtJZXYxM1FjeFNxd0FWUUc1eEpiYndFel85ZmRkbDBwaUZWRGYySmxKZjltVG5aUmhLUzNVV2w1QzlhOUMzNllJalZ6YmZ6TDFHYWRDUmZQNGZtSE9IdFRMQnlhQUFvNm5mTlBleHRPVG5mNXRybVVsUnAxSmgtZXNVdi1rWXpvMXFGZWluZ3FlWnhEdHlHa2JKWGt3UklIb2ZFU0JCUmR0UkdmR2NXZkl3dTZ4dWNJVU5ZR1E4cWVRRmtrVDg5V1FZa0k3em9pVERBT0g5S2FMMFE?oc=5",
-     "source": "MarketWatch",
-     "date": "2026-12-16T15:41:00.000Z"
+     "title": "Spain’s Pablo Hernandez de Cos appointed next European Central Bank president",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMXlWTnBVRWFhcW9LdmIyNm5Pb1l4RzNMZThra3c0eEs0ZkpxcmI2a05YbkF1alFYY082UmtucV9wR1FaVVhNNWtFVFB0dzd0aHgtMnhSbU1qNkgwMlYzTzk0dV9rRTNIeFprSktwanl1QVB2dkEzNVBvcGFWM0hKQjVfQVNQZjEzVHVBQnlnV2o3aENFQVZhLWM3SnlXVVpEaHFTallBTk8yRlU4TDg1OWdiYlpPQ2NvS19GUm1MNnBTUUhtZUln?oc=5",
+     "source": "The Irish Times",
+     "date": "2026-12-16T22:23:09.000Z"
     },
     {
-     "title": "Gold Price Drops Over 2% as UBS Warns of Risks to Central Bank Demand",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOal85NUdxcC1iQU9rYTZlVEVhanF0TUNUUTk3NmVWOXFEWE9qMWo0dnFxWW9XU2ZLR2hEQmNvb3NBWkxweU9zbTkzQWhzSUlLaGxSSTFZUU5GblFKLVNyX3pwQVdoU1NqUm9URU9CS2pJc0pEX2RUMkFBRzlRSjc5anFHZVhiLWd6WWdGM2FMV2NxS3hNdk45MnFZcFQ1UjNUVGs2SFU2aEM?oc=5",
-     "source": "CoinCodex",
-     "date": "2026-12-16T15:25:00.000Z"
+     "title": "USD/CAD & USD/MXN 2027 Outlook: Will the US Dollar Continue to Rule the Market?",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSVNNZVNwTGJIVVJZTUdkRW1FLVJUR0dKYUZSNk9kLUNYbTJJVmJKSzl6WlE4RXVDTjlXazFmS3cxWGhEcFRlLWR3alNFVGlGei1sOHZrOVE2bmx2WnZYVUtkMnc5bV95bU5kekJBQ2l1NUZoMDdhdHZZX3pHOWhpVkdMSDRzMEQ3SzNpNzBzWFlUR2tFVGZjTkxZUUNSTUZKUFBqbl9xOFRvX2ZnenJ2NkJPVExkVWQzX3FUanRVcnp0WE15?oc=5",
+     "source": "FOREX.com",
+     "date": "2026-12-16T22:18:43.000Z"
     },
     {
-     "title": "Kenya diaspora remittances: North American flows fall 12.7%",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRzUzV0tpRWQ0aUlBRlpQaklRWk1tbjA4U0tjOS1CRUl5Y1V6N2dyRTM5b00yS1EzWWRrUVBNcEUwUnhESjRqZ25pRGRDRWI4QWVKX2J5R3hGeFVOcm4yWnRxMnhFTmVYcDc2VnpvQS10VHdLT0lvQUZoNk84TjVyRg?oc=5",
-     "source": "DNE Africa",
-     "date": "2026-12-16T15:23:00.000Z"
-    },
-    {
-     "title": "Kenya growth is robust but debt vulnerabilities remain, IMF says",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYTJmX0VlVjVhOUlzQnc0QnRfdTcyQ01Ia21zOVlEcTVpTEhta2hINVVZcHJQQTl5dnpOcWlqWDAzN2RncU5LSC1fM3RsdERrNGlzcjRmWVRpT0JiQ0VOUTZvWWFkajFJRjNhQ2hYUjE2aDR2XzdWV2xDZ2tEb0ZmYWIwdVBRanlDMVBNTllMa1NmUkROTHp2S2ZhX3JnSmxjNDFKUkhlLWo?oc=5",
-     "source": "Yahoo Finance",
-     "date": "2026-12-16T15:00:49.000Z"
-    },
-    {
-     "title": "Iraq’s debt to central bank rises 11.1% to $32.3bn in 2025",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMGNSNzRvU0ZHTDFPaUhjWXlzMU5HMEh1d3ZvTGtuZHp4ZFhTRTB1NkhWV0VVSDFqN3RIS05OYkpId3VsS1gxS2l4Y1Zhbzl4NEJaQUJaTENvNlVQU0RhRDJYamJURjByc2JnOUpldlJvOEE1Wk9uQ3I0Ymd5dlpBal9aWnZPV3V3bGs2Qw?oc=5",
+     "title": "Argentina’s central bank resumes dollar buying as IMF presses for reserve build-up",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUXpBRkJWRXE1MEtsUGxEbGkyMlVLUXB5Q0RWUUw0aVJZa1RaYlV0T1dXY1U1SFhST0JscHZ4bXVlQTBwa0RvWDNOaGxmd1VWTFQ0aUh5VE1lQ1Nxb2pIQTd3YklWbzVwYmJfRnYwSzlCWTJlQW5ObXJOZkI4X1BtaGhFbmdiSVllM0pXcGxvR2swXzVwdjhfeFU1RERIYzhndV9uWVJ4UE9OUDJWMHpz?oc=5",
      "source": "IntelliNews",
-     "date": "2026-12-16T14:57:03.000Z"
+     "date": "2026-12-16T22:15:18.000Z"
     },
     {
-     "title": "Gold could hit a record in 2027, but investors 'may not like' what gets it there – Peter Schiff",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbkVFZkU5RnN0dWFmSE9Zcm1La1kwNFhtNkJ3bVlKVzdEUXJLX1dtNTVzQ1V2aGdPV21LQ1lJM3pBUDE4RW5neEVqY1BYbDh1ajRtc2RWUkJnVTN3QjhSNHA0M2VDNklLby05UUtMdXNGY2p4NGhOWGJZVm4zbWVvOVpNblpRZ3ZZUTdONk5VbkJQTXdybzVvbnh3Zjh3RUtWdGxWQ2VhYmo2TTRuZ0dmR1g3R0xwQQ?oc=5",
+     "title": "The Swiss National Bank’s $109.3M Bitcoin exposure sits in Strategy shares",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jNXRUSGxDRV9zYVFWcnRBLVR3eG0wTXY1RmpyY0JwVV8xR3N0aV91UWpMdlpoV0VzR3FOcFNsZkdiZENCbFlBU3dvQ0VtZjBUTEs3RkctckM?oc=5",
+     "source": "Cryptonews.net",
+     "date": "2026-12-16T22:14:31.000Z"
+    },
+    {
+     "title": "Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVzdKWHhYMVhLbEl2UWtjSWdMZVpCdHZJOExTdEJxZVo5RXFYWjdVaU1zZFlFYlZoUk43Yk1hUEJFVGVPaG5QTGJqMDhWaUpRWXJtSlUwTE42aGE3N0g0NUNqbGY2M1ZVbVpVcG0zZUc3UmhnejVoTnVibjRMdUVnYU9LanhwS3BWOWtSZEtydVY3a2tKVFVUT3dFWjlQeGd4TmdIOFpYU1dkZm9KMFp2SG54emVyTC1D?oc=5",
      "source": "Kitco",
-     "date": "2026-12-16T14:53:12.000Z"
+     "date": "2026-12-16T22:14:12.000Z"
+    },
+    {
+     "title": "Spanish banking veteran de Cos appointed new head of European Central Bank",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOckZqbmFGVDV1UGZIcTZvMkR3YllocjFuLS1pam9DSEpWd0c1RmxqQWlsZHpDUFZMMTFfMEpXQzhLVlhDOUcwUUJ5a3pXcDMwNG95NTNkVUpTa3BYNkpSZGMyY3laWnNjYkQ4ZEFNOXZFX3RXb1Rkbi1fcDNrcWJuemE1cDNndw?oc=5",
+     "source": "The Globe and Mail",
+     "date": "2026-12-16T21:59:56.000Z"
     }
    ],
    "spike": true
@@ -767,40 +767,40 @@
    "newsStale": true,
    "headlines": [
     {
-     "title": "Kentucky AG joins 3 other AGs to sue ‘high-risk’ AI companies seeking safeguards",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUjM4Vm9IRncwWTFqSmVnZ3ZqWXpHdk4wNlBqckZlSUJzbGJBeGxXQmNIaWtaZDVMQTdieGp1RmdHTnY4TU1FMHJRbTdnN1JVanBobzIwNU1qTlBaS2pWcXU3d3VrMnlRWHhJckxUTHJ2eUlBQVU2SU95NkcwX1BGODZJMGc0bHpjdnpMWUlJQVl2SlB4RzFybGVGLThlcWptQS13SGRwZFVYbzlMS3VWZkVQTHc0eTFoYjQxeC1Lbw?oc=5",
-     "source": "Kentucky Lantern",
-     "date": "2026-12-16T15:34:03.000Z"
+     "title": "Kraft Heinz Uses AI to Recover $3 Million in Lost Sales",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNlFKck5md21qMC1IXzhGcGdENF8tcXhXUXhVTjBMMk5ROC10N3hzc2p3cTg0MVFiNzBROEkwdHNTS09kZVpHM2RoUnlVT0lBWS1iOGFBQVI1Q1BnU190ZU1EeFdGdUVZV09XYm9nLXR1WVItVkJrTjNxNGRtek1iNnR6UURJbklzdXZwZVRCWFUtX3VJT1lkc2RVUWlUaGd2Q3ZyRWQ5MkZCUU80WFgwYmNB?oc=5",
+     "source": "PYMNTS.com",
+     "date": "2026-12-16T22:46:45.000Z"
     },
     {
-     "title": "Grants support You Chen’s AI research to improve care",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdTJjRkp3YlBEZk5CYTdyZ19yOEhWUXRNMGFYVGg3VWVLNGNyQVM5MEhTS2RSejlnd0ZzWjE0T3FMSzN4MnNBd2VsWDIzVU93Q3FvNU5CM0VPU0stenNCVDlYQ2JLa1hOZlpaU1l0Ynczb1dsSVdDUThYRGZRWU96UlRCVFVLTlo0LTJZenpPcw?oc=5",
-     "source": "Vanderbilt Health News",
-     "date": "2026-12-16T15:32:03.000Z"
+     "title": "House Democrats unveil an ‘AI Bill of Rights’",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB?oc=5",
+     "source": "The Washington Post",
+     "date": "2026-12-16T22:46:02.000Z"
     },
     {
-     "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
-     "source": "The New York Times",
-     "date": "2026-12-16T15:25:46.000Z"
+     "title": "Trump admin launches AI workforce hub to track impacts on the labor market",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNnllOHNzSjZnMWRLWDlyWlU5VEE3NzVMajF5a1VQWVp5STB5eUpDejEwM0REdEEwMXI3UVJtVjRFRGRIWlhDMnhZbVRoZjJtU1RQM2R3cGNxbFhOTGwtNDdhUUpIdHYtSkprSjlZRjZ4ZDN1QlFPaWtrOVM5Mm4yalg3WGdENzVHWWhoekNkUmpRczZhb0dJYjRRTFJkcV82eExJWWxGRFJCRXJ6bVJKUWF1RndTeWpkRWw0Snd5VEtlNG1uVzV4TEticE1ITGpCaDg5dm1YM1FCZFJSbWhiaXdCb05ldw?oc=5",
+     "source": "Nextgov/FCW",
+     "date": "2026-12-16T22:39:00.000Z"
     },
     {
-     "title": "An Overview of the US DOJ’s Approach to AI Deployment — From Its Super Intelligence Task Force to Application of Its Compliance Framework",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdDI1N1UzU2xDa2EyZ3Y2bE85ODZkV2xlbXMzVjZJTlRmN0xOSk5nRUx6Mi1MYTF0dlN3TEwzRDVLRExSakEzSDE0eWp3VnlZRGVBRE1sTnF4am1yY3V5RDd6MUdfMHdlOFozWFk3ekVPWnVvelhCQ1RjeEJ2a1JsbjZ4SURSZFVDUHc?oc=5",
-     "source": "JD Supra",
-     "date": "2026-12-16T15:23:55.000Z"
+     "title": "Can AI and better monitoring save newborn babies’ lives? Northwestern researchers launch project to find out",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aSlBSQkN0eldndDdOYWgyM21CNzhVTlcwT2FlTWFWNm1zcmtsNTJHSUxYbHdCUUFRSG1RbDZ4SHRnSi0tcE9CQlB1TmtfV0NobDd3TmtuV3l6YXhwNkc0M3Btc2s0ZDBpM2hZaG15UQ?oc=5",
+     "source": "Daily Herald",
+     "date": "2026-12-16T22:38:03.000Z"
     },
     {
-     "title": "Chemical clue leads custom AI model to new family of superconductors",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2VrVVczaS1JZ3NQaEVTTDMyTlBhczdjTUkzS3NxV0lSQ3hiM2JRazNmVHJTMlYtWnk1Um50LUJ6Qk81VlctbFlLQVBOLUlhX0VhR1FKRzFyU2M0Z3VKZGswclAxVVlOZ0Z5NUdWRjA4LVJFNkl5eWpSRUVHSS1WaERuek5rOFdTbk1sWmhjYk40TTc5OEtzdUswcnhwRVRzZ0dLdnhB?oc=5",
-     "source": "Cornell Chronicle",
-     "date": "2026-12-16T15:12:58.000Z"
+     "title": "Google agrees to $1 billion children's privacy settlement over AI search",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVWZiU1JzSmVUc3JOU2ZiMXJ6OGRpNHpVWTBvRGhiTW4wVVpQNWlSRmdrN1g4OXVPTDVadTZkdzdHX2F3Zl96S0xqWVM2anRUWlQxbXRkQVh2NURIcWNzT09hM3Rxdk1SYTkwQWI4cDFIQWxkaE1nODBsZ3U4VlZRU3JYYjhCaW5fWEU5UXlwYUlHY2hXN2psaGpjX0JjZE4zRnpxeTV4bElzcTZibXNFT21wbktyV0xTY21j?oc=5",
+     "source": "France 24",
+     "date": "2026-12-16T22:37:13.000Z"
     },
     {
-     "title": "The 3,000-Year-Old Law That Could Tame AI",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnNRMk1pRUtpazNOSDRBSFBCV2FwczZsdnByclRwNWRBWXpRZVJQdjVGTnNJTHJjMEptVzlUWlpTYlc1aURmUzZSVkd5OFZXUUEtWFpPaDVKRk1Bb0hmcEs2T0pDRGlkV3JnTmowcVBmdFpyVDRWaTRsNGxzaTlvTC04WVM?oc=5",
-     "source": "Time Magazine",
-     "date": "2026-12-16T15:12:55.000Z"
+     "title": "Allstate says 'almost continuous' AI cyberattacks caused recent outages",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXJhWVkzUTgtUk43MTg1RUVHb01IU0JCeC16M1VldXIxSV95LThRU2pkdU1IbGtKSElPdEVwTmxYb214aXBfcGpQOWdoZlpWOEI2Tmpham5XRzNTbENhaFZrcFo1SmVvcW9rbkxna05vOHctNXdhamJCS0QwVWhVRDZEN0NCYXJhVXpKeEJwQzBwUERGYXE2b2huREJCQlkweGo0dtIBqgFBVV95cUxPWUJ6VHE4YzcyMFZyRWdkWVJKYklfNm5MYThXX28wZklDME4wbENqc2t1b2lJOURiQ2kzcXZOQ0VLUUVWazJ3Um5pQUdod3pYWmtteXpBMWEtd3pvT1REVUdENk1FV1ZmdlpncHpZYmtucmdYdFVFb0M2U296dXVmb18tMGRMeWNjbG5lZTZrRGdaYlFsUy1kNnE3ak1OYkhFNzdZSW0yRkdsUQ?oc=5",
+     "source": "FOX 5 Atlanta",
+     "date": "2026-12-16T22:35:00.000Z"
     }
    ],
    "spike": false
@@ -828,15 +828,10 @@
     299,
     355
    ],
-   "newsNow": 3.73,
-   "newsUsual": 4.839,
-   "newsRatio": 0.7706967080439395,
+   "newsNow": 3.915,
+   "newsUsual": 4.767,
+   "newsRatio": 0.8213611560339904,
    "newsSpark": [
-    5.363,
-    6.337,
-    8.46,
-    8.529,
-    4.953,
     4.775,
     4.458,
     4.141,
@@ -845,47 +840,52 @@
     3.108,
     4.767,
     3.543,
-    3.916
+    3.916,
+    2.848,
+    4.264,
+    2.881,
+    4.123,
+    3.707
    ],
-   "newsAsOf": "20261210",
-   "newsFetchedAt": "2026-12-12T03:36:46.398Z",
-   "newsStale": true,
+   "newsAsOf": "20261216",
+   "newsFetchedAt": "2026-12-16T22:54:28.074Z",
+   "newsStale": false,
    "headlines": [
     {
-     "title": "Proposed NC laws on homeless camps, election changes and court power ultimately fall to vetoes",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcmFqdkR0aElNaXVtYjZOTDJFc3pyWmVpQTZwU0l0WVQ4VUZLQXZuS2NXNEpVX0U0N3hsQ0thekg5SzJETnpjZDRQRk9CcUVLRW5ZRUVQTVVFLTcxbVh2dmJGTjBjcndqem5KNGQwRUhxQVMxUi11YlJYYk81dFNMR3pWQm5JM1RpRjlUUFY0eGl6Skg1YnZ5M2NmbkE0enM3eFZ6Y1hRckhfNVVEWkV3bkVYSmJSY1g3ZzlTLWVMMXdaX05EY1k4?oc=5",
-     "source": "NC Newsline",
-     "date": "2026-12-16T15:48:22.000Z"
+     "title": "Federal Judge Strikes Down Immigration and Election Conditions on $2 Billion in FEMA Preparedness Grants",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT0w3MmdPU2lWUF9QLThVd1VyQm1vc1lzb3MyNkFNN1ZudU9lbHV3NGhIcG1sVlBrUTZWR203QTh3MEVYUkxKQWtHSVFzSV9nSjdORXprekJVVFl5MGthVVlNQnFpRXRGZUJZVlViRnFXOXdpeDBxRlB1TGhsaGJJRkJYaFNnQQ?oc=5",
+     "source": "Latin Times",
+     "date": "2026-12-16T22:41:33.000Z"
     },
     {
-     "title": "Special election set for Senate District 33",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZMjEzRUxOYjd0UjkwakRQVl94S296NEYwQ0MxWHEtSEN3MFBBSzh2bnJJU1JMd3BMQlJMZ19saW9PbFZPQTZOQWZyMmdtNTZEUl92bTVfcU5sY0lQVmlEdmN3UFRxMDhOQ2hVUVp3REZtWWVIZHZBOEExTDfSAZABQVVfeXFMT1RNaUtjMEEzektrNFJRM2dRMlV6RXUxaF9Jdno0TXRUVm94OWxyNi1nU3cxVy1tS2FIb3VWZjBaUkIwQnl6MWFHVFpCdUV6N2R5eG9HY1ZCZEdFS3RkeDJqaWdmSmx6WXB1Z1FNbUVKTmtVVGlYOTNqWkJ2UDVMWVhEWV9OZGJXQjl3ZU05anJj?oc=5",
-     "source": "WTOK",
-     "date": "2026-12-16T15:32:00.000Z"
+     "title": "State finds no evidence of crime in Alaska’s U.S. Senate election",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWkFTY1M5eDlwQTZnWWpZQUgtcTlmdWd2aGQ5WHdvUmRyYUd4MlRJVHB0all1Wjd1R0dlWFkzTzJwX1hNUkpRbXpvMWJDOWZzemNvYjZFMzRKUEt6SlBFcXBZcGtQajg1UDkxUWY0MmpHMHVoQ1FoOHRuVEFIRUNpSWhkMUI5LS1ZNWVnQ2pUOUxhNzZ1cThoalVLeW12NjFEOGp3UUFWVU1OSnF1bjdrUVdhRQ?oc=5",
+     "source": "Alaska Public Media",
+     "date": "2026-12-16T22:37:00.000Z"
     },
     {
-     "title": "Michigan clerk could be out of job after allegedly changing, canceling voter registrations",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaFhKbzBZWDRpSzhnR0tlY2lJUUdaV1Z1YUhuM0RWSHZ1cXU3UDBOSS1aUnN3dVdwdUtuV3owTi1wX0lnaDhnRHJjSVVNQ0hNcUdjN1dxeGVPaDJBYkswSFlpbzdfdGdlTjV4RW16eHA1TkpRSnpmd2RTeG1xdVdLZUFVTlpFblVVandmVUZ6YWdCUnZXaWZBeUR0SHlHTnlqX0Y2ZDZBdy0xaDFZa0E?oc=5",
-     "source": "Votebeat",
-     "date": "2026-12-16T15:23:00.000Z"
+     "title": "2026 midterms: Which campaigns spent the most per vote?",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXAta0ZObVl4a0MwZHBBZG45UG5aRmNfYlZoZlo1ZGJEUFE5MVNHOFJfbUtvaWw0dmx6NmNEUHdxcjJSUFpYTVp2cTJWdFZyZFBYU2RMY0YzbXNtU3YzMXh3QVY3a3dZVDRQMGFaM29jQmVjTk1pa3hvMEloOTlZV2w3SGxvSzRtX0wzZkkzWjBMczJJcnZxVmVsTHF5M09LZDNaQ1pOS2tIeXJOTU1VcFZNcjRnQWg4WUFTVkR6N0w0Zw?oc=5",
+     "source": "OpenSecrets",
+     "date": "2026-12-16T22:35:45.000Z"
     },
     {
-     "title": "Byron Donalds begins naming state government department heads",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNzZJQXQyS01VR21OcUpCNGFnakhPR25MemxsbEtNQXI5VVF0Q2F3VndJNE0zZDlYa1hyRDhvREQyZTJLVjQtWEZNeUdrU19fVXRXQzQxRUR1ZXhzdjJmYVZxNVVhNDRHVEhxR3VDQ3Z3N0R0U0ROekxGYlJKZF9kbTEwMVF3NWRtZkMzUlAwNDRoTmFYa0tkNFlQTXdaTEZfTkpxdHZrcU9MYlFZZXFtLXBWbncxY3kxMlk1ZzgteDFBeXdsb2kwZFdISkU?oc=5",
-     "source": "Tallahassee Democrat",
-     "date": "2026-12-16T15:22:00.000Z"
+     "title": "Ohio secretary of state demands local election board resign after vote-counting errors",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQQ3Z2UGFsa0twc2lhcGx0djBzbHFqOURZb0VhdVpvV00wQWlFRVM5bXpOX2dVMEF3Y1dfT2JhZzg1cFc2UzRLOWwyV2J6QmFjMjdqQ1pPQnA0bzZpUm5qdU5penl0TlEtZDJoLUFxZlN0VGVfbE0zRlcwdkFQRERxWFZLb0dtbUNxbWwwY3dfTklkdlg3Zk9kMUZfQ2FvcS1PSzcxWjg3eFlzVVQ5d1AxUmZBc3lvWl8tMVE5Q2ZMc0dLQkhuNXFzM2R1VjB6TS02cnN4SDRjZUZEeDJVTUxJNUJ6SzVTVlhyMXdZcEozTUxzOUtUU1d6Mk5QY0RqM19uOG5LT1BQWTE0Yl9HeWs4Vg?oc=5",
+     "source": "Idaho State Journal",
+     "date": "2026-12-16T22:27:04.000Z"
     },
     {
-     "title": "How best to resolve the court’s latest election law case",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR0xza2NHb2UwZHJpOWhhdEdCakk1Q0pLS0d0Wnp6b2lwVDQ4a25UN00tanB4Y2t2c1JnZUNfSThQRjdyMTJwOFFqb0k4bS1PTllJeVhhbkJnMzhMU2pCWnBoa05lLWxQbFVLZ2VsakpoLVVzeTlXNU5CN0txLTVBcVY5VmExcGU3TkM3ekFESjJCbmpfUXc?oc=5",
-     "source": "SCOTUSblog",
-     "date": "2026-12-16T15:11:15.000Z"
+     "title": "Candidate’s wife used AI to flag Ohio election discrepancies. Who first found missing ballots remains disputed",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNWdtRVVaN1hENDNKWU5HZFdkNmItajBRQzZJc0ZpbjdtX08wSGFUWVM3NDRJdV9LYVROb2RHSmZFUV9RUmtvMzZJak05MWxsNzZtTjVmaEpjTzBOYnRtb1otTlRQRHJLaWJxeVNab0FuaGN6Z0NJV3dIS1FqQkdCa3BLM25POU5iWEhrRnV3dWE1dTFMNjI3dGVfbWlFOFZ0YUVpRDl6UWZZUDdIc0dtQ01zY1BZVzlWSElWd0FGWl9kRmphV014ZENEbGs?oc=5",
+     "source": "StateScoop",
+     "date": "2026-12-16T22:23:34.000Z"
     },
     {
-     "title": "Access Denied: Reviewing Website Accessibility and Information Barriers for Voters With Disabilities",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY3ZsYmdYV0VWMWVyN1VDcGxFYy1VNFAyZXZDTU0xTDAyTUJwLVM2T1o0WmF3RTVjbnRmVkxPaEVqOGVjZjJrSWJUemhHcWc2Z2E2akpUS2g3UGQ0Y1lSbENmMTRGWU5VVE9uRFdxODV3ZEFlUG1tdDlXcGt2TThBT3VKSU8zSjlhSFRUc29pM0ZsRFE2TW5TS0FmY2VDRVZpUDFYN054WGFKNWlPU1Y4UWlrNDBpYUJaNEVPamhjQnI0aTA?oc=5",
-     "source": "Center for Democracy and Technology",
-     "date": "2026-12-16T15:10:27.000Z"
+     "title": "Candidate for Floyd County commissioner race argues for special election in court",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORnhFbkFqWk9OandsNVlBY19wYklvODY4ZnNzRGl6b09kcmd3Nm9IUG1hdWxwdk1VS0liNEtGdnBoRmF5VHEwb290My1OSGZPZjdYQjY2cVhaLXlTWURiaEp4Ym0yQXVfeDRkd2FQeTVGMXJrSVdYQ0ZLWnpESWV2X2NLczdfcTdvZnlCTzVvSUJmVUlsdGVZTEpRbEQ2SWxDR28wMXpyR2N0WEFYeEJEQlNZUndYM1dtRl80aWxXOEZkZ2RuNGd6SW9EbTRtRXhvaVlFLVhQandFX1hzSjJlWXVRYThmWnpuMVl5MkFrMEZRVTc2TDFVOGRyam1zVkU?oc=5",
+     "source": "WHAS11",
+     "date": "2026-12-16T22:21:00.000Z"
     }
    ],
    "spike": false
@@ -937,40 +937,40 @@
    "newsStale": false,
    "headlines": [
     {
-     "title": "Dollar Rallies on Euro and Pound Weakness and Crude Oil Strength",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNF92YWhqa09oU0hlMGZHSHlOV1J0Smt5SDFBX0dvVVpId1A2R1hGd1lsNkN4Z0p4bmFLbHo3bWpTNVg2dnp4YzdiZFNKQ1hOZ3l4Z0RoWUNXT21FaEhSXzZ4NmRabE0wOUI0dDdfVW1XTEN2S1l5S1psd1RFWDNYU1VPNUZnZlJYb3VTcUFKRTVSdHVvUWVRWGxvanVDUmZWRGdoZW9ORjNlT1Rm?oc=5",
-     "source": "Barchart.com",
-     "date": "2026-12-16T15:32:28.000Z"
+     "title": "Dallas Fed energy survey finds slower activity growth",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON2NKZG1ibDc4VGNmclJQWTZDYS1zNnBJR01ORnV3UlJJeWNjZDNmWklwa2ZQQ01jdVd0NjN3dFEtanBfMUNwTTBXR2NZdmFZOGJPanVKTWx2WXdxbVc3Qnh4TU5hU0ZROVpVR1NaZExxbjdxNEF2Z1gxQlNuVjg5YnVxeXd4dlEwSDBHUWVxWFVyWjdTRHFQZV9ScXFwQ1dBVmc?oc=5",
+     "source": "Midland Reporter-Telegram",
+     "date": "2026-12-16T22:40:24.000Z"
     },
     {
-     "title": "Crude oil bounces off four-month lows on escalating Middle East tanker attacks (USO:NYSEARCA)",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm95SGJRMC1ya2hhY1FDZHJLcUpqUXdkZnM1QTJnMHY3R25nSUNQNjYwQkxIWVNibGItbFVWcFRWa0hIbVhOajU3TnpKR0pCSnpkMmRTMTY1SVpnc2hBOEpmXzdwUWp6MVB5djVweFZKMS01S19rbmtIa0Q3WmJxdUFxTTZORVY0RDFqQnlVV2F6Vnllamw5QnA1dTVLREFmUFJRbEhqdjF2cjlacHBrZjZCUW5QTVk?oc=5",
-     "source": "Seeking Alpha",
-     "date": "2026-12-16T15:30:12.000Z"
-    },
-    {
-     "title": "India's Crude Oil Imports Slump 16% to Three-Month Low",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRGRGeHhWMVY2amNZY2Y3OXFRVlJQS0x0Y1haaU51TjlMY3hnZF9SU2E3NjV3MkVFdE9XTFhUMkZmMUM1aGg3Z3VJVmpLNVFZVE9mTWx1ZzQyX2hxVER5bEVzaEE1X0J0cENMRkVuYlR5Wi1lYUF6SFhrM1ZvUDN1aElIU3luRzhpc2Rnb3JtZFNHNzJyLUtNM2dMNE90Q3NtZ3FIak9HdDJvZVVO0gGyAUFVX3lxTE1DeUJIWmhrbHZpZU95UkF2NTF3bzFZYWJJOTlGR2wtNTlENjlpellpTkZRNzcwT0dmNjBLX0pSbGpCU29IOTZCVWs4X3RVNzJrVjJlLWhGdjgybHRtNTFmOG9yY05zT2o2Q1R1VzNPeUhOTTdaelFnaUxsOGg0RU1aMENwTnQwNTNWMF9KRFJGbGswelV2cUowRlFMVHF0TUFlM2w2X2gxQjVPTTdCQ0xUWlE?oc=5",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "date": "2026-12-16T15:30:00.000Z"
-    },
-    {
-     "title": "TREASURIES-Longer-dated US yields rise as stocks recover, oil prices gain",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWDNrOFdHVzgtQndRMm5IcnU1ZGdPdDFRYnctQ3QzVFlHUXF5cWZBbFJla21VMGtONXJObHFuY29QSTFJM1c4c0FkVmNOOEIwSy1sX2JBRVlQX2FuNXRRNGpTMmxxQ3JpOFpEOWtqbHRhM0JiVnNiOVN4bVhGbkQ4QmdUTHB4X2FyM09Zdm10eEh1SDJlN3RDX1ZINzBDejVUamtnZlpOc2doSUdfcExMSUlFWDd4cHFLZlZXZURRd2JPUXc?oc=5",
-     "source": "www.marketscreener.com",
-     "date": "2026-12-16T15:22:30.000Z"
-    },
-    {
-     "title": "Cotton Holding Steady on Wednesday Morning",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ENERMY3VvQXItMXM1Z0g1aXZ2dGpPSk9lQU9MUWJBMUpqTk5GamllbWItcS1idDllNWxldzEzZlJXRUdxSTR1SzI3ZTBYME9HV0lKMEQxa25ZVHJ2NWdwTWJaN2xLVEt4dEZBWTVLM3ZQeTJqc1VOakpYMA?oc=5",
+     "title": "Dollar Soars on Crude Oil Strength and Higher T-Note Yields",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSDdzdkhFUmpJM1NBUXdtVmxISVFtZ3pjbExMQjFJZ0ZrTEtBMVRYUjdsU0t5bEFoMDRvbVNnY2Z1Z1pwWDVLcEdYVWRwNlNvcjhDdzZ1ZUlFSmhvX01WbzVsTU5GOXlseW9lZ29SdGN2NDZZMFJxMjVpRER2VWk4RXR2ZkotYkFLVzNIanpmd0cyQQ?oc=5",
      "source": "Nasdaq",
-     "date": "2026-12-16T15:08:00.000Z"
+     "date": "2026-12-16T22:17:00.000Z"
     },
     {
-     "title": "Oil Prices Jump After Tanker Attacks In The Arabian Gulf",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3U5NFltTDF2QnFZUjhRYUJsQzJOMWd1N21vSVVuaXJMNnFRQ1V2a3dKZE9PUkMwSVNxZ0RyZXJPa1cxU3MzYlNIQVBidGRfdzI0dndtcTVVX21haHpPSlhKWDlGY1RLcG1PQ2JEeWk3cURZRHc2WWc4NTVURDhJVC1ISVA4aHMzZ3h1NXRR?oc=5",
-     "source": "Finimize",
-     "date": "2026-12-16T15:04:43.000Z"
+     "title": "Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVzdKWHhYMVhLbEl2UWtjSWdMZVpCdHZJOExTdEJxZVo5RXFYWjdVaU1zZFlFYlZoUk43Yk1hUEJFVGVPaG5QTGJqMDhWaUpRWXJtSlUwTE42aGE3N0g0NUNqbGY2M1ZVbVpVcG0zZUc3UmhnejVoTnVibjRMdUVnYU9LanhwS3BWOWtSZEtydVY3a2tKVFVUT3dFWjlQeGd4TmdIOFpYU1dkZm9KMFp2SG54emVyTC1D?oc=5",
+     "source": "Kitco",
+     "date": "2026-12-16T22:14:12.000Z"
+    },
+    {
+     "title": "Crude Prices Surge as Iran Broadens Attacks on Persian Gulf Shipping",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2xpODM2TVl5UmQxTmVjM0tCcmo4NEg0OU9qRUtrM2N3bG1uXzlhcFZ6V21PbFVwOHRFR0ZPTzZQNElzOFJrVm9IclRaS1Nya2dCSmFPNjVGaHdiTHRzQjZIM2ZWdTlIbGpzN2VlNkZBVWhuRE9PckxVYzc4TUw3aF9Sby1CcGlMbkNwNnZsQmpVNGZfTS16WURB?oc=5",
+     "source": "Nasdaq",
+     "date": "2026-12-16T21:54:00.000Z"
+    },
+    {
+     "title": "Colder US Weather Forecasts Boost Nat-Gas Prices",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSE5ZdU5YbkpLUU5feV9LeGQwZk9NamhyeGVDREVoSVN5UmF0bkk2YlNfUHhFUUNxd3RGWm1WZDNVYkxVaFFkaUsxZE1xYWZEQnZCeVdOcEZ4NkJZcmFIZ1o1TmFJdDVGbWoxcEtxcWZnUVFFLWl5MDdmWjd5dzdqT0FWLUVFOW45eVE?oc=5",
+     "source": "Nasdaq",
+     "date": "2026-12-16T21:54:00.000Z"
+    },
+    {
+     "title": "TSX closes higher as oil price rise offsets gold drop",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3hXM0tfN0RWNE1UaWhWX1dtZV9YMElicjJpdGlGTnp5NHQ1NkRvd1BLWG5KVVZWU2JQazU0bVVVLWJwb2lweVpVeDNDUVUxcHB3Y2stYURUd0VjSk05WmxyamlMaFE2X01DOGM4ZVVPaHJkU2N1R3ZvVWtRRV9fODF4bjE4eGdsTWJEWnpLLWxHYjkwelJoYzBGSTVLWlFxRXc?oc=5",
+     "source": "Investing.com",
+     "date": "2026-12-16T21:45:00.000Z"
     }
    ],
    "spike": false
